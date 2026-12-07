@@ -1,0 +1,6 @@
+{
+  "name": "MS Friends & Co",
+  "description": "MS Friends & Co (https://msfriendsandco.com) — Verified pharmaceutical medicines, healthcare products, medical equipment, online ordering, and pharmacy inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
